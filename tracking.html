@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>American Luxe Consignment Tracking</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#1e3c72,#2a5298);
+text-align:center;
+padding:60px;
+color:white;
+}
+
+.container{
+background:white;
+color:black;
+padding:40px;
+border-radius:12px;
+width:520px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+color:#2a5298;
+}
+
+input{
+padding:12px;
+width:80%;
+font-size:16px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+margin-top:15px;
+padding:12px 25px;
+font-size:16px;
+background:#28a745;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1f8b39;
+}
+
+.congrats{
+font-size:34px;
+color:green;
+font-weight:bold;
+margin-top:20px;
+}
+
+.details{
+margin-top:15px;
+font-size:18px;
+line-height:1.6;
+}
+
+.carimg{
+margin-top:20px;
+width:100%;
+border-radius:10px;
+}
+
+.invalid{
+color:red;
+font-size:18px;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>American Luxe Consignment Tracking</h1>
+
+<p>Enter your Consignment Number</p>
+
+<input type="text" id="code" placeholder="Consignment Number">
+
+<br>
+
+<button onclick="check()">Check Status</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function check(){
+
+var code=document.getElementById("code").value;
+
+if(code=="STL-45872"){
+
+document.getElementById("result").innerHTML=
+
+"<div class='congrats'>🎉 CONGRATULATIONS 🎉</div>"+
+
+"<div class='details'>"+
+"<b>American Luxe Deal Successfully Completed</b><br><br>"+
+"Your order has completely arrived and is ready for collection.<br>"+
+"You may collect the vehicle at any time.<br><br>"+
+
+"<b>Vehicle Details</b><br>"+
+"Model: Land Cruiser 300 Series<br>"+
+"Variant: ZX Twin-Turbo Diesel<br>"+
+"Color: Pearl White<br>"+
+"Condition: Brand New<br>"+
+"Status: Delivered & Ready for Pickup"+
+"</div>"+
+
+"<img class='carimg' src='https://upload.wikimedia.org/wikipedia/commons/0/0c/Toyota_Land_Cruiser_300.jpg'>";
+
+}
+
+else{
+
+document.getElementById("result").innerHTML=
+"<div class='invalid'>Invalid Consignment Number</div>";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
